@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: MIT OR Apache-2.0
 pragma solidity 0.8.24;
 
 // TEST-ONLY helpers. Several are deliberately broken or hostile. Never deploy them.

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: MIT OR Apache-2.0
 pragma solidity 0.8.24;
 
 /// @notice TEST ONLY — a plain contract with no UUPS logic. Upgrading to it would

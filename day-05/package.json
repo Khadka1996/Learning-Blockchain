@@ -15,7 +15,7 @@
     "slither": "slither . --hardhat-ignore-compile"
   },
   "author": "Manish Khadka",
-  "license": "MIT",
+  "license": "MIT OR Apache-2.0",
   "devDependencies": {
     "@eslint/js": "^9.39.5",
     "@nomicfoundation/hardhat-chai-matchers": "^2.1.2",

@@ -18,7 +18,7 @@
     "ex:challenge": "hardhat run exercises/solutions/challenge.js"
   },
   "author": "Manish Khadka",
-  "license": "MIT",
+  "license": "MIT OR Apache-2.0",
   "engines": { "node": ">=20" },
   "devDependencies": {
     "@eslint/js": "9.39.5",

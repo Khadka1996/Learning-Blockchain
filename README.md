@@ -1,5 +1,13 @@
 # Learning Blockchain in 15 Days
 
+> **Learn blockchain and Solidity development from zero, in public.** A 15-day course with working code, tests, security reviews, exercises and a free 84-page study guide: SHA-256 hashing, blocks and Proof of Work, keys and signatures, Merkle trees, Ethereum and the EVM, Solidity, ERC-20, NFTs (ERC-721/1155), smart-contract security, DeFi (AMM), Layer 2 and zero-knowledge proofs. Free and open source.
+
+[![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue)](#license)
+![Solidity](https://img.shields.io/badge/Solidity-smart%20contracts-363636?logo=solidity)
+![Study guide](https://img.shields.io/badge/study%20guide-84%20pages-orange)
+![Progress](https://img.shields.io/badge/15%20of%2015%20days-complete-success)
+![Stars](https://img.shields.io/github/stars/Khadka1996/Learning-Blockchain?style=social)
+
 A public, day-by-day log of mastering blockchain development — from hashing fundamentals to DeFi, upgradeable contracts, Layer 2 and zero-knowledge proofs.
 
 > ### 📘 Free complete study guide (PDF, 84 pages)
@@ -123,6 +131,24 @@ Each day's README lists its exact commands.
 
 Progress is posted on [LinkedIn](https://www.linkedin.com/in/manishkhadka1996) every morning and evening. Suggestions and corrections are welcome — open an issue.
 
+## FAQ
+
+**Is this good for complete beginners?** Yes. Day 1 starts with a single hash in Node.js and each day adds one idea in plain words.
+
+**What will I learn?** How blockchains work (hashing, blocks, consensus, keys), how Ethereum and the EVM work, how to write, test and attack Solidity smart contracts, and how tokens, NFTs, DeFi, Layer 2 and zero-knowledge proofs fit together.
+
+**Is there a PDF?** Yes, a [free 84-page study guide](guide/Learning-Blockchain-Complete-Study-Guide.pdf) covering all 15 days.
+
+**What comes next?** Part 2: [30 Days of Building Blockchain](https://github.com/Khadka1996/30-Days-of-Building-Blockchain), where I build 27 projects and a capstone dApp.
+
+**Is the code production-ready?** No. It is teaching code. Do not use it with real funds without an independent audit.
+
 ## License
 
-[MIT](LICENSE)
+Dual-licensed under either the [MIT License](LICENSE-MIT) or the [Apache License 2.0](LICENSE-APACHE), at your option. Contributions are accepted under the same terms. Third-party code keeps its own license (OpenZeppelin Contracts: MIT; any file marked otherwise in its SPDX header, such as GPL-3.0, stays under that license).
+
+## Cite this project
+
+See [CITATION.cff](CITATION.cff). If this helped you, a ⭐ star helps other learners find it.
+
+<!-- keywords: learn blockchain, solidity tutorial, ethereum for beginners, smart contract security, erc20, erc721, defi amm, layer 2, zero knowledge proofs, study guide pdf -->

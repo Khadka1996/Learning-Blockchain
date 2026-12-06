@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this learning material, please cite it as below."
+title: "Learning Blockchain in 15 Days"
+abstract: "A 15-day blockchain developer course in public: hashing, blocks, keys, Merkle trees, Ethereum and the EVM, Solidity, ERC-20, NFTs, smart-contract security, DeFi, Layer 2 and zero-knowledge proofs, with tested code, QA reports, exercises and a free 84-page study guide."
+type: software
+authors:
+  - family-names: Khadka
+    given-names: Manish
+    website: "https://khadka-manish.com.np"
+repository-code: "https://github.com/Khadka1996/Learning-Blockchain"
+license: "MIT OR Apache-2.0"
+date-released: "2026-10-29"
+keywords:
+  - solidity
+  - smart-contracts
+  - blockchain
+  - ethereum
+  - defi
+  - hardhat
+  - openzeppelin
+  - learn-blockchain

@@ -20,7 +20,7 @@
     "ex3": "node exercises/solutions/ex3-upgrade-check.js"
   },
   "author": "Manish Khadka",
-  "license": "MIT",
+  "license": "MIT OR Apache-2.0",
   "engines": {
     "node": ">=20"
   },

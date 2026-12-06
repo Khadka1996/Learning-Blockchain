@@ -27,7 +27,7 @@
     "audit:evening": "hardhat test test/06-evening-audit.test.js"
   },
   "author": "Manish Khadka",
-  "license": "MIT",
+  "license": "MIT OR Apache-2.0",
   "engines": {
     "node": ">=20.12"
   },
